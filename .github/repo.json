@@ -1,21 +1,27 @@
 {
   "name": "awesome-ai-video-prompts",
-  "description": "Awesome AI video prompts: curated text-to-video and image-to-video prompts for Kling 3.0, Veo 3, Wan 2.5, Runway Gen-4 and Seedance, each with model, mode, duration, a why-it-works note and a render-report field. Camera moves, lighting and motion vocab. Plus Sora alternatives after the shutdown. CC BY 4.0. By UniqAI.",
-  "homepage": "https://uniqai.app/video?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts",
+  "description": "Awesome AI video prompts for Kling 3.0, Veo 3, Wan 2.5, Runway and Seedance: curated text-to-video prompts with model, settings and why each works. CC BY 4.0.",
+  "homepage": "https://uniqaiapp.github.io/awesome-ai-video-prompts/",
   "topics": [
     "awesome",
     "awesome-list",
     "ai-video",
+    "ai-video-generator",
     "video-prompts",
+    "prompt-library",
+    "prompt-engineering",
     "text-to-video",
     "image-to-video",
     "kling",
+    "kling-ai",
     "veo3",
     "wan",
     "runway",
     "seedance",
     "sora-alternative",
-    "prompt-engineering",
+    "generative-ai",
+    "claude-skills",
+    "open-source",
     "uniqai"
   ],
   "social_preview": "assets/social-preview.png",
@@ -26,5 +32,5 @@
     "wiki": false,
     "projects": false
   },
-  "notes": "Description and topics from the shared meta.json, with two changes: the license word is CC BY 4.0 (the org convention for data repos, and what LICENSE says), not CC0; and 'what the clip looked like' became 'a render-report field', because most entries in 0.1.0 have no render report yet (see README, Limits and honesty). Model names match references/model-notes.md (Runway Gen-4 family, Seedance 2.x). When uniqai.app/prompts is published, switch homepage to it."
+  "notes": "Description and topics from the shared meta.json, with two changes: the license word is CC BY 4.0 (the org convention for data repos, and what LICENSE says), not CC0; and 'what the clip looked like' became 'a render-report field', because most entries in 0.1.0 have no render report yet (see README, Limits and honesty). Model names match references/model-notes.md (Runway Gen-4 family, Seedance 2.x). Homepage is the GitHub Pages gallery; the description is keyword-first and at most 160 chars."
 }

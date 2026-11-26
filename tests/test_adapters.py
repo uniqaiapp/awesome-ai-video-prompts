@@ -86,7 +86,8 @@ class TestSkill(unittest.TestCase):
         self.assertEqual(meta["name"], REPO)
         self.assertTrue(meta["description"])
         self.assertLessEqual(len(meta["topics"]), 20)
-        self.assertIn("utm_campaign=" + REPO, meta["homepage"])
+        self.assertEqual(meta["homepage"], "https://uniqaiapp.github.io/%s/" % REPO)
+        self.assertLessEqual(len(meta["description"]), 160)
 
 
 class TestHygiene(unittest.TestCase):

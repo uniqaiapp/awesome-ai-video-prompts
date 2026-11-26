@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="awesome-ai-video-prompts by UniqAI" src="assets/banner.svg" width="1280" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.jpg">
+  <img alt="awesome-ai-video-prompts by UniqAI: a film strip of stills, each labelled with a prompt title from the list and the model it is written for" src="assets/banner-dark.jpg" width="1280">
 </picture>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-d1fe17?style=flat-square&labelColor=0d0f12)](LICENSE)
@@ -15,6 +15,8 @@
 **Kling 3.0, Veo 3, Wan 2.5, Runway, Seedance용 엄선된 AI 영상 프롬프트. 모델, 설정, 그리고 각 프롬프트가 통하는 이유까지 함께 적었습니다.**
 
 [빠른 시작](#빠른-시작) · [프롬프트 목록](#프롬프트-목록) · [작동 방식](#작동-방식) · [예시](#예시) · [설치](#설치) · [FAQ](#faq)
+
+<a href="https://uniqaiapp.github.io/awesome-ai-video-prompts/"><img alt="Screen recording of the live gallery at uniqaiapp.github.io/awesome-ai-video-prompts: typing rain into search, filtering to Kling 3.0, copying a prompt, then switching the filter to Veo 3" src="assets/demo.gif" width="880"></a>
 
 </div>
 

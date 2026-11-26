@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="awesome-ai-video-prompts by UniqAI" src="assets/banner.svg" width="1280" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.jpg">
+  <img alt="awesome-ai-video-prompts by UniqAI: a film strip of stills, each labelled with a prompt title from the list and the model it is written for" src="assets/banner-dark.jpg" width="1280">
 </picture>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-d1fe17?style=flat-square&labelColor=0d0f12)](LICENSE)
@@ -15,6 +15,8 @@
 **精选 AI 视频提示词：Kling 3.0、Veo 3、Wan 2.5、Runway 和 Seedance，每条都注明模型、参数设置，以及它为什么有效。**
 
 [快速开始](#快速开始) · [提示词列表](#提示词列表) · [工作原理](#工作原理) · [示例](#示例) · [安装](#安装) · [FAQ](#faq)
+
+<a href="https://uniqaiapp.github.io/awesome-ai-video-prompts/"><img alt="Screen recording of the live gallery at uniqaiapp.github.io/awesome-ai-video-prompts: typing rain into search, filtering to Kling 3.0, copying a prompt, then switching the filter to Veo 3" src="assets/demo.gif" width="880"></a>
 
 </div>
 

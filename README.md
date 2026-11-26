@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="awesome-ai-video-prompts by UniqAI" src="assets/banner.svg" width="1280" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.jpg">
+  <img alt="awesome-ai-video-prompts by UniqAI: a film strip of stills, each labelled with a prompt title from the list and the model it is written for" src="assets/banner-dark.jpg" width="1280">
 </picture>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-d1fe17?style=flat-square&labelColor=0d0f12)](LICENSE)
@@ -18,13 +18,15 @@
 
 [Quickstart](#quickstart) · [The list](#the-list) · [How it works](#how-it-works) · [Examples](#examples) · [Install](#install) · [FAQ](#faq)
 
+<a href="https://uniqaiapp.github.io/awesome-ai-video-prompts/"><img alt="Screen recording of the live gallery at uniqaiapp.github.io/awesome-ai-video-prompts: typing rain into search, filtering to Kling 3.0, copying a prompt, then switching the filter to Veo 3" src="assets/demo.gif" width="880"></a>
+
 </div>
 
 English · [Русский](README.ru.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 # Awesome AI Video Prompts: Kling 3.0, Veo 3, Wan, Runway, Seedance
 
-A curated list of AI video prompts (text-to-video and image-to-video) for Kling 3.0, Veo 3, Wan 2.5, Runway Gen-4 and Seedance 2.x, plus a short set of image prompts for Flux, Nano Banana and GPT Image. Every entry carries the prompt in a code block, the model it is written for, mode, duration, aspect, a note on why the structure works, and a `rendered_on` field that stays empty until someone reports a real render. The data is JSON; the Markdown pages and the counts below are generated from it.
+awesome-ai-video-prompts is a free, open-source (CC BY 4.0) curated list of AI video prompts (text-to-video and image-to-video) for Kling 3.0, Veo 3, Wan 2.5, Runway Gen-4 and Seedance 2.x, plus a short set of image prompts for Flux, Nano Banana and GPT Image. Every entry carries the prompt in a code block, the model it is written for, mode, duration, aspect, a note on why the structure works, and a `rendered_on` field that stays empty until someone reports a real render. The data is JSON; the Markdown pages and the counts below are generated from it.
 
 | **Model-specific, not generic** | **Honest about results** | **Works as an agent skill** |
 |:---|:---|:---|
