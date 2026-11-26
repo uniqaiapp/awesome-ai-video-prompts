@@ -1,0 +1,34 @@
+# AI video prompts (UniqAI, open source)
+
+> 52 prompts for AI video and image models (Kling 3.0, Veo 3, Wan 2.5, Runway Gen-4, Seedance 2.x, Flux, Nano Banana, GPT Image). Each record names the model it is written for, the mode (text-to-video, image-to-video, text-to-image, image edit), clip length, aspect ratio and why the structure works. 'Written for' is separate from 'rendered on': only 7 records have a reported render. License CC BY 4.0, attribution "UniqAI, https://github.com/uniqaiapp/awesome-ai-video-prompts".
+
+## Pages
+
+- [All prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/): searchable gallery
+- [Kling 3.0 prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/kling-3/)
+- [Veo 3 prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/veo-3/)
+- [Wan 2.5 prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/wan-2-5/)
+- [Runway Gen-4 family prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/runway/)
+- [Seedance 2.x prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/seedance/)
+- [Flux prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/flux/)
+- [Nano Banana (Gemini image) prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/nano-banana/)
+- [GPT Image prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/gpt-image/)
+- [Camera moves](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/camera-moves/)
+- [Product](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/product/)
+- [Portrait](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/portrait/)
+- [Nature](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/nature/)
+- [Action](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/action/)
+- [Ads](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/ads/)
+- [Anime](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/anime/)
+- [Image to video](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/image-to-video/)
+- [Stills (image prompts)](https://uniqaiapp.github.io/awesome-ai-video-prompts/use-case/stills/)
+
+## Data
+
+- [Raw JSON on GitHub](https://github.com/uniqaiapp/awesome-ai-video-prompts/tree/main/data/prompts): one file per use case, schema in data/schema.json
+- [How each model reads a prompt](https://github.com/uniqaiapp/awesome-ai-video-prompts/blob/main/references/model-notes.md): vendor guides with check dates
+
+## Make the video
+
+- [UniqAI video generator](https://uniqai.app/video): text-to-video and image-to-video in the browser
+- [UniqAI models](https://uniqai.app/models): Kling, Veo, Nano Banana and others

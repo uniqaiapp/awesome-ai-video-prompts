@@ -14,6 +14,8 @@
 
 **Curated AI video prompts for Kling 3.0, Veo 3, Wan 2.5, Runway and Seedance, with model, settings and why each one works.**
 
+**[▶ Try it in your browser: search, filter and copy all prompts](https://uniqaiapp.github.io/awesome-ai-video-prompts/)**
+
 [Quickstart](#quickstart) · [The list](#the-list) · [How it works](#how-it-works) · [Examples](#examples) · [Install](#install) · [FAQ](#faq)
 
 </div>
@@ -27,6 +29,18 @@ A curated list of AI video prompts (text-to-video and image-to-video) for Kling 
 | **Model-specific, not generic** | **Honest about results** | **Works as an agent skill** |
 |:---|:---|:---|
 | Each prompt follows the vendor's own guide (cited with a date): one camera move for Kling, audio in its own sentence for Veo, labelled shots for Seedance. | "Written for" and "rendered on" are separate fields. The counts in this README come from `scripts/stats.py`, not from a keyboard. | `SKILL.md` lets Claude Code, Cursor or Codex search the list and adapt the closest prompt to your shot. |
+
+## Start here
+
+| You want to | Go to |
+|:---|:---|
+| Browse and copy prompts without installing anything | [The web gallery](https://uniqaiapp.github.io/awesome-ai-video-prompts/) |
+| Prompts for one model | [Kling 3.0](https://uniqaiapp.github.io/awesome-ai-video-prompts/kling-3/) · [Veo 3](https://uniqaiapp.github.io/awesome-ai-video-prompts/veo-3/) · [all models](prompts/by-model/) |
+| Search from the terminal | [Quickstart](#quickstart) |
+| Let your coding agent pick and adapt a prompt | [Install the skill](#install) |
+| Render a prompt right away | [UniqAI video generator](https://uniqai.app/video/text-to-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
+
+Sister project: [HablaMusic](https://github.com/hablamusic) for AI music.
 
 ## Quickstart
 
