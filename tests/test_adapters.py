@@ -116,6 +116,8 @@ class TestHygiene(unittest.TestCase):
             path = os.path.join(ROOT, rel)
             if os.path.splitext(rel)[1].lower() not in TEXT_EXT or not os.path.isfile(path):
                 continue
+            if os.path.basename(rel) == "OFL.txt":  # third-party font licence, must keep its own copyright
+                continue
             try:
                 text = open(path, encoding="utf-8").read()
             except UnicodeDecodeError:
