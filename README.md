@@ -399,7 +399,7 @@ Issues and pull requests are welcome: a new prompt with its "why", a render repo
 
 ## License
 
-Prompts, data and references: [CC BY 4.0](LICENSE), attribution "UniqAI, https://github.com/uniqaiapp/awesome-ai-video-prompts". Scripts and tests: [MIT](LICENSE) © UniqAI.
+Prompts, data and docs: CC BY 4.0 ([LICENSE](LICENSE)), attribution "UniqAI, https://github.com/uniqaiapp/awesome-ai-video-prompts". Code (scripts, tests, SKILL.md, adapters): MIT ([LICENSE-CODE](LICENSE-CODE)) © UniqAI. Which paths fall under which: see [NOTICE](NOTICE).
 
 ---
 
