@@ -49,7 +49,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 <!-- generated:stats:start -->
 | モデル | 対象プロンプト数 |
 |:---|---:|
-| Kling 3.0 (`kling-3`) | 32 |
+| Kling 3.0 (`kling-3`) | 33 |
 | Veo 3 (`veo-3`) | 7 |
 | Wan 2.5 (`wan-2.5`) | 12 |
 | Runway Gen-4 family (`runway-gen-4`) | 3 |
@@ -67,17 +67,17 @@ python3 scripts/find.py --model kling-3 --use-case product
 | アクション | 5 |
 | 広告 | 4 |
 | アニメ | 4 |
-| 画像から動画 | 6 |
+| 画像から動画 | 7 |
 | 静止画（画像プロンプト） | 8 |
 
 | モード | プロンプト数 |
 |:---|---:|
 | テキストから動画 (`t2v`) | 38 |
-| 画像から動画 (`i2v`) | 6 |
+| 画像から動画 (`i2v`) | 7 |
 | テキストから画像 (`t2i`) | 6 |
 | 画像編集 (`i2i`) | 2 |
 
-合計 52 件のプロンプト：動画 44 件、画像 8 件。7 件にはレンダリング報告があり（`rendered_on` が空ではありません）、45 件はベンダーのプロンプトガイドまたは UniqAI のライブラリに基づいていますが、レンダリング報告はまだありません。
+合計 53 件のプロンプト：動画 45 件、画像 8 件。7 件にはレンダリング報告があり（`rendered_on` が空ではありません）、46 件はベンダーのプロンプトガイドまたは UniqAI のライブラリに基づいていますが、レンダリング報告はまだありません。
 <!-- generated:stats:end -->
 
 ## プロンプト一覧
@@ -166,6 +166,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 - [Illustration: gentle natural motion, keep the style](prompts/by-use-case/image-to-video.md#illustration-gentle-natural-motion-keep-the-style) · kling-3, wan-2.5 · `i2v` · 5 s
 - [Product photo: quarter turn with sound](prompts/by-use-case/image-to-video.md#product-photo-quarter-turn-with-sound) · veo-3 · `i2v` · 8 s
 - [City photo: traffic and lights come alive](prompts/by-use-case/image-to-video.md#city-photo-traffic-and-lights-come-alive) · wan-2.5, kling-3 · `i2v` · 5 s
+- [Product photo: moving light, locked product](prompts/by-use-case/image-to-video.md#product-photo-moving-light-locked-product) · kling-3 · `i2v` · 5 s
 
 [「画像から動画」のプロンプトをすべて全文で見る →](prompts/by-use-case/image-to-video.md)
 
@@ -184,7 +185,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 
 ### モデル別
 
-- [Kling 3.0](prompts/by-model/kling-3.md) · 32 件 · 無音クリップ
+- [Kling 3.0](prompts/by-model/kling-3.md) · 33 件 · 無音クリップ
 - [Veo 3](prompts/by-model/veo-3.md) · 7 件 · 音声あり
 - [Wan 2.5](prompts/by-model/wan-2.5.md) · 12 件 · 音声あり
 - [Runway Gen-4 family](prompts/by-model/runway-gen-4.md) · 3 件 · 無音クリップ

@@ -1,6 +1,6 @@
 # Image to video prompts
 
-6 prompts for image to video, grouped by the model each one was written for first (other models it suits are listed on the entry).
+7 prompts for image to video, grouped by the model each one was written for first (other models it suits are listed on the entry).
 
 [Back to the README](../../README.md) · [By model](../by-model/) · [By use case](../by-use-case/)
 
@@ -61,6 +61,20 @@ Animate this illustration: gentle natural motion, hair and clothes move in a lig
 **Why it works.** The last sentence is the important one: 'keep the art style and the character design exactly as in the image' is the instruction that stops an illustration from drifting toward photorealism.
 
 <sub>id `kling-i2v-animate-illustration` · tags: `illustration`, `push-in`, `style-lock`</sub>
+
+#### Product photo: moving light, locked product
+
+Model: `kling-3` · Mode: `i2v` · Duration: 5 s · Aspect: 9:16 · Rendered: no report yet
+
+```text
+In the photo, a narrow strip of soft window light moves slowly from left to right across the table behind the cup. Keep the cup, handle, tabletop and camera completely still. Maintain the original framing and keep the open space above the cup clear until the final frame.
+```
+
+**Why it works.** Only the background light moves so the cup stays readable as a fixed silhouette. Keeping the original crop and upper margin gives an editor a stable area for a later title.
+
+Follows: [Ace Data Cloud, Kling video API image-to-video reference](https://docs.acedata.cloud/en/guides/kling/kling_videos), checked 2026-12-21.
+
+<sub>id `kling-i2v-ceramic-cup-light-sweep` · tags: `product`, `static-camera`, `micro-motion`, `vertical`</sub>
 
 ## Written first for Veo 3
 

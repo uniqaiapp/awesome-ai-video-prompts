@@ -49,7 +49,7 @@ Obtienes los prompts que coinciden como texto, cada uno con una línea `Why it w
 <!-- generated:stats:start -->
 | Modelo | Prompts escritos para él |
 |:---|---:|
-| Kling 3.0 (`kling-3`) | 32 |
+| Kling 3.0 (`kling-3`) | 33 |
 | Veo 3 (`veo-3`) | 7 |
 | Wan 2.5 (`wan-2.5`) | 12 |
 | Runway Gen-4 family (`runway-gen-4`) | 3 |
@@ -67,17 +67,17 @@ Obtienes los prompts que coinciden como texto, cada uno con una línea `Why it w
 | Acción | 5 |
 | Anuncios | 4 |
 | Anime | 4 |
-| Imagen a video | 6 |
+| Imagen a video | 7 |
 | Imágenes fijas (prompts de imagen) | 8 |
 
 | Modo | Prompts |
 |:---|---:|
 | texto a video (`t2v`) | 38 |
-| imagen a video (`i2v`) | 6 |
+| imagen a video (`i2v`) | 7 |
 | texto a imagen (`t2i`) | 6 |
 | edición de imagen (`i2i`) | 2 |
 
-52 prompts en total: 44 de video, 8 de imagen. 7 tienen un reporte de render (`rendered_on` no está vacío); 45 siguen la guía de prompts del proveedor o la biblioteca de UniqAI, pero todavía no tienen reporte de render.
+53 prompts en total: 45 de video, 8 de imagen. 7 tienen un reporte de render (`rendered_on` no está vacío); 46 siguen la guía de prompts del proveedor o la biblioteca de UniqAI, pero todavía no tienen reporte de render.
 <!-- generated:stats:end -->
 
 ## La lista
@@ -166,6 +166,7 @@ Una línea por prompt; el enlace abre la entrada completa con el texto del promp
 - [Illustration: gentle natural motion, keep the style](prompts/by-use-case/image-to-video.md#illustration-gentle-natural-motion-keep-the-style) · kling-3, wan-2.5 · `i2v` · 5 s
 - [Product photo: quarter turn with sound](prompts/by-use-case/image-to-video.md#product-photo-quarter-turn-with-sound) · veo-3 · `i2v` · 8 s
 - [City photo: traffic and lights come alive](prompts/by-use-case/image-to-video.md#city-photo-traffic-and-lights-come-alive) · wan-2.5, kling-3 · `i2v` · 5 s
+- [Product photo: moving light, locked product](prompts/by-use-case/image-to-video.md#product-photo-moving-light-locked-product) · kling-3 · `i2v` · 5 s
 
 [Todos los prompts de imagen a video con el texto completo →](prompts/by-use-case/image-to-video.md)
 
@@ -184,7 +185,7 @@ Una línea por prompt; el enlace abre la entrada completa con el texto del promp
 
 ### Por modelo
 
-- [Kling 3.0](prompts/by-model/kling-3.md) · 32 prompts · clips sin audio
+- [Kling 3.0](prompts/by-model/kling-3.md) · 33 prompts · clips sin audio
 - [Veo 3](prompts/by-model/veo-3.md) · 7 prompts · genera audio
 - [Wan 2.5](prompts/by-model/wan-2.5.md) · 12 prompts · genera audio
 - [Runway Gen-4 family](prompts/by-model/runway-gen-4.md) · 3 prompts · clips sin audio

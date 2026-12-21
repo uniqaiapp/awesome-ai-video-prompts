@@ -151,5 +151,35 @@
     ],
     "rendered_on": [],
     "added": "2026-10-28"
+  },
+  {
+    "id": "kling-i2v-ceramic-cup-light-sweep",
+    "title": "Product photo: moving light, locked product",
+    "use_case": "image-to-video",
+    "mode": "i2v",
+    "models": [
+      "kling-3"
+    ],
+    "duration_s": 5,
+    "aspect": "9:16",
+    "prompt": "In the photo, a narrow strip of soft window light moves slowly from left to right across the table behind the cup. Keep the cup, handle, tabletop and camera completely still. Maintain the original framing and keep the open space above the cup clear until the final frame.",
+    "why": "Only the background light moves so the cup stays readable as a fixed silhouette. Keeping the original crop and upper margin gives an editor a stable area for a later title.",
+    "tags": [
+      "product",
+      "static-camera",
+      "micro-motion",
+      "vertical"
+    ],
+    "rendered_on": [],
+    "source": {
+      "label": "Original contribution",
+      "date": "2026-12-21"
+    },
+    "guide": {
+      "label": "Ace Data Cloud, Kling video API image-to-video reference",
+      "url": "https://docs.acedata.cloud/en/guides/kling/kling_videos",
+      "date": "2026-12-21"
+    },
+    "added": "2026-12-21"
   }
 ]

@@ -49,7 +49,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 <!-- generated:stats:start -->
 | 모델 | 해당 모델용 프롬프트 수 |
 |:---|---:|
-| Kling 3.0 (`kling-3`) | 32 |
+| Kling 3.0 (`kling-3`) | 33 |
 | Veo 3 (`veo-3`) | 7 |
 | Wan 2.5 (`wan-2.5`) | 12 |
 | Runway Gen-4 family (`runway-gen-4`) | 3 |
@@ -67,17 +67,17 @@ python3 scripts/find.py --model kling-3 --use-case product
 | 액션 | 5 |
 | 광고 | 4 |
 | 애니메이션 | 4 |
-| 이미지를 영상으로 | 6 |
+| 이미지를 영상으로 | 7 |
 | 정지 이미지(이미지 프롬프트) | 8 |
 
 | 모드 | 프롬프트 수 |
 |:---|---:|
 | 텍스트에서 영상 (`t2v`) | 38 |
-| 이미지에서 영상 (`i2v`) | 6 |
+| 이미지에서 영상 (`i2v`) | 7 |
 | 텍스트에서 이미지 (`t2i`) | 6 |
 | 이미지 편집 (`i2i`) | 2 |
 
-총 52개 프롬프트: 영상 44개, 이미지 8개. 7개는 렌더링 보고가 있고(`rendered_on`이 비어 있지 않음), 45개는 제조사 프롬프트 가이드 또는 UniqAI 라이브러리를 따르지만 아직 렌더링 보고가 없습니다.
+총 53개 프롬프트: 영상 45개, 이미지 8개. 7개는 렌더링 보고가 있고(`rendered_on`이 비어 있지 않음), 46개는 제조사 프롬프트 가이드 또는 UniqAI 라이브러리를 따르지만 아직 렌더링 보고가 없습니다.
 <!-- generated:stats:end -->
 
 ## 프롬프트 목록
@@ -166,6 +166,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 - [Illustration: gentle natural motion, keep the style](prompts/by-use-case/image-to-video.md#illustration-gentle-natural-motion-keep-the-style) · kling-3, wan-2.5 · `i2v` · 5 s
 - [Product photo: quarter turn with sound](prompts/by-use-case/image-to-video.md#product-photo-quarter-turn-with-sound) · veo-3 · `i2v` · 8 s
 - [City photo: traffic and lights come alive](prompts/by-use-case/image-to-video.md#city-photo-traffic-and-lights-come-alive) · wan-2.5, kling-3 · `i2v` · 5 s
+- [Product photo: moving light, locked product](prompts/by-use-case/image-to-video.md#product-photo-moving-light-locked-product) · kling-3 · `i2v` · 5 s
 
 [「이미지를 영상으로」 프롬프트 전체 보기(전문 포함) →](prompts/by-use-case/image-to-video.md)
 
@@ -184,7 +185,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 
 ### 모델별
 
-- [Kling 3.0](prompts/by-model/kling-3.md) · 32개 프롬프트 · 무음 클립
+- [Kling 3.0](prompts/by-model/kling-3.md) · 33개 프롬프트 · 무음 클립
 - [Veo 3](prompts/by-model/veo-3.md) · 7개 프롬프트 · 오디오 생성
 - [Wan 2.5](prompts/by-model/wan-2.5.md) · 12개 프롬프트 · 오디오 생성
 - [Runway Gen-4 family](prompts/by-model/runway-gen-4.md) · 3개 프롬프트 · 무음 클립

@@ -1,6 +1,6 @@
 # AI video prompts (UniqAI, open source)
 
-> 52 prompts for AI video and image models (Kling 3.0, Veo 3, Wan 2.5, Runway Gen-4, Seedance 2.x, Flux, Nano Banana, GPT Image). Each record names the model it is written for, the mode (text-to-video, image-to-video, text-to-image, image edit), clip length, aspect ratio and why the structure works. 'Written for' is separate from 'rendered on': only 7 records have a reported render. License CC BY 4.0, attribution "UniqAI, https://github.com/uniqaiapp/awesome-ai-video-prompts".
+> 53 prompts for AI video and image models (Kling 3.0, Veo 3, Wan 2.5, Runway Gen-4, Seedance 2.x, Flux, Nano Banana, GPT Image). Each record names the model it is written for, the mode (text-to-video, image-to-video, text-to-image, image edit), clip length, aspect ratio and why the structure works. 'Written for' is separate from 'rendered on': only 7 records have a reported render. License CC BY 4.0, attribution "UniqAI, https://github.com/uniqaiapp/awesome-ai-video-prompts".
 
 ## Pages
 

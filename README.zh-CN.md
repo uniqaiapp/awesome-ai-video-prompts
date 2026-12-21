@@ -49,7 +49,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 <!-- generated:stats:start -->
 | 模型 | 为其编写的提示词数 |
 |:---|---:|
-| Kling 3.0 (`kling-3`) | 32 |
+| Kling 3.0 (`kling-3`) | 33 |
 | Veo 3 (`veo-3`) | 7 |
 | Wan 2.5 (`wan-2.5`) | 12 |
 | Runway Gen-4 family (`runway-gen-4`) | 3 |
@@ -67,17 +67,17 @@ python3 scripts/find.py --model kling-3 --use-case product
 | 动作 | 5 |
 | 广告 | 4 |
 | 动漫 | 4 |
-| 图生视频 | 6 |
+| 图生视频 | 7 |
 | 静态图（图像提示词） | 8 |
 
 | 模式 | 提示词数 |
 |:---|---:|
 | 文生视频 (`t2v`) | 38 |
-| 图生视频 (`i2v`) | 6 |
+| 图生视频 (`i2v`) | 7 |
 | 文生图 (`t2i`) | 6 |
 | 图像编辑 (`i2i`) | 2 |
 
-共 52 条提示词：视频 44 条，图像 8 条。其中 7 条附有渲染报告（`rendered_on` 非空）；45 条依据厂商提示词指南或 UniqAI 提示词库编写，但尚无渲染报告。
+共 53 条提示词：视频 45 条，图像 8 条。其中 7 条附有渲染报告（`rendered_on` 非空）；46 条依据厂商提示词指南或 UniqAI 提示词库编写，但尚无渲染报告。
 <!-- generated:stats:end -->
 
 ## 提示词列表
@@ -166,6 +166,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 - [Illustration: gentle natural motion, keep the style](prompts/by-use-case/image-to-video.md#illustration-gentle-natural-motion-keep-the-style) · kling-3, wan-2.5 · `i2v` · 5 s
 - [Product photo: quarter turn with sound](prompts/by-use-case/image-to-video.md#product-photo-quarter-turn-with-sound) · veo-3 · `i2v` · 8 s
 - [City photo: traffic and lights come alive](prompts/by-use-case/image-to-video.md#city-photo-traffic-and-lights-come-alive) · wan-2.5, kling-3 · `i2v` · 5 s
+- [Product photo: moving light, locked product](prompts/by-use-case/image-to-video.md#product-photo-moving-light-locked-product) · kling-3 · `i2v` · 5 s
 
 [查看全部「图生视频」提示词（含完整文本）→](prompts/by-use-case/image-to-video.md)
 
@@ -184,7 +185,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 
 ### 按模型
 
-- [Kling 3.0](prompts/by-model/kling-3.md) · 32 条提示词 · 无声片段
+- [Kling 3.0](prompts/by-model/kling-3.md) · 33 条提示词 · 无声片段
 - [Veo 3](prompts/by-model/veo-3.md) · 7 条提示词 · 生成音频
 - [Wan 2.5](prompts/by-model/wan-2.5.md) · 12 条提示词 · 生成音频
 - [Runway Gen-4 family](prompts/by-model/runway-gen-4.md) · 3 条提示词 · 无声片段
