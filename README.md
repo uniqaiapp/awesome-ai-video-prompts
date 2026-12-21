@@ -63,7 +63,7 @@ You get the matching prompts as text, each with a `Why it works` line and whethe
 <!-- generated:stats:start -->
 | Model | Prompts written for it |
 |:---|---:|
-| Kling 3.0 (`kling-3`) | 32 |
+| Kling 3.0 (`kling-3`) | 33 |
 | Veo 3 (`veo-3`) | 7 |
 | Wan 2.5 (`wan-2.5`) | 12 |
 | Runway Gen-4 family (`runway-gen-4`) | 3 |
@@ -81,17 +81,17 @@ You get the matching prompts as text, each with a `Why it works` line and whethe
 | Action | 5 |
 | Ads | 4 |
 | Anime | 4 |
-| Image to video | 6 |
+| Image to video | 7 |
 | Stills (image prompts) | 8 |
 
 | Mode | Prompts |
 |:---|---:|
 | text to video (`t2v`) | 38 |
-| image to video (`i2v`) | 6 |
+| image to video (`i2v`) | 7 |
 | text to image (`t2i`) | 6 |
 | image edit (`i2i`) | 2 |
 
-52 prompts in total: 44 video, 8 image. 7 carry a render report (`rendered_on` is not empty); 45 follow a vendor prompt guide or the UniqAI library but have no render report yet.
+53 prompts in total: 45 video, 8 image. 7 carry a render report (`rendered_on` is not empty); 46 follow a vendor prompt guide or the UniqAI library but have no render report yet.
 <!-- generated:stats:end -->
 
 ## The list
@@ -180,6 +180,7 @@ One line per prompt; the link opens the full entry with the prompt text, the why
 - [Illustration: gentle natural motion, keep the style](prompts/by-use-case/image-to-video.md#illustration-gentle-natural-motion-keep-the-style) · kling-3, wan-2.5 · `i2v` · 5 s
 - [Product photo: quarter turn with sound](prompts/by-use-case/image-to-video.md#product-photo-quarter-turn-with-sound) · veo-3 · `i2v` · 8 s
 - [City photo: traffic and lights come alive](prompts/by-use-case/image-to-video.md#city-photo-traffic-and-lights-come-alive) · wan-2.5, kling-3 · `i2v` · 5 s
+- [Product photo: moving light, locked product](prompts/by-use-case/image-to-video.md#product-photo-moving-light-locked-product) · kling-3 · `i2v` · 5 s
 
 [All image to video prompts with the full text →](prompts/by-use-case/image-to-video.md)
 
@@ -198,7 +199,7 @@ One line per prompt; the link opens the full entry with the prompt text, the why
 
 ### By model
 
-- [Kling 3.0](prompts/by-model/kling-3.md) · 32 prompts · silent clips
+- [Kling 3.0](prompts/by-model/kling-3.md) · 33 prompts · silent clips
 - [Veo 3](prompts/by-model/veo-3.md) · 7 prompts · generates audio
 - [Wan 2.5](prompts/by-model/wan-2.5.md) · 12 prompts · generates audio
 - [Runway Gen-4 family](prompts/by-model/runway-gen-4.md) · 3 prompts · silent clips

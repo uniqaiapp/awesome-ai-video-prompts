@@ -49,7 +49,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 <!-- generated:stats:start -->
 | Модель | Промптов для модели |
 |:---|---:|
-| Kling 3.0 (`kling-3`) | 32 |
+| Kling 3.0 (`kling-3`) | 33 |
 | Veo 3 (`veo-3`) | 7 |
 | Wan 2.5 (`wan-2.5`) | 12 |
 | Runway Gen-4 family (`runway-gen-4`) | 3 |
@@ -67,17 +67,17 @@ python3 scripts/find.py --model kling-3 --use-case product
 | Экшен | 5 |
 | Реклама | 4 |
 | Аниме | 4 |
-| Фото в видео | 6 |
+| Фото в видео | 7 |
 | Картинки (промпты для изображений) | 8 |
 
 | Режим | Промптов |
 |:---|---:|
 | текст в видео (`t2v`) | 38 |
-| картинка в видео (`i2v`) | 6 |
+| картинка в видео (`i2v`) | 7 |
 | текст в картинку (`t2i`) | 6 |
 | редактирование картинки (`i2i`) | 2 |
 
-Всего 52 промпта: 44 для видео, 8 для картинок. У 7 есть отчёт о рендере (`rendered_on` заполнено); 45 написаны по гайду вендора или взяты из библиотеки UniqAI, но отчёта о рендере пока нет.
+Всего 53 промпта: 45 для видео, 8 для картинок. У 7 есть отчёт о рендере (`rendered_on` заполнено); 46 написаны по гайду вендора или взяты из библиотеки UniqAI, но отчёта о рендере пока нет.
 <!-- generated:stats:end -->
 
 ## Список
@@ -166,6 +166,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 - [Illustration: gentle natural motion, keep the style](prompts/by-use-case/image-to-video.md#illustration-gentle-natural-motion-keep-the-style) · kling-3, wan-2.5 · `i2v` · 5 s
 - [Product photo: quarter turn with sound](prompts/by-use-case/image-to-video.md#product-photo-quarter-turn-with-sound) · veo-3 · `i2v` · 8 s
 - [City photo: traffic and lights come alive](prompts/by-use-case/image-to-video.md#city-photo-traffic-and-lights-come-alive) · wan-2.5, kling-3 · `i2v` · 5 s
+- [Product photo: moving light, locked product](prompts/by-use-case/image-to-video.md#product-photo-moving-light-locked-product) · kling-3 · `i2v` · 5 s
 
 [Все промпты категории «Фото в видео» с полным текстом →](prompts/by-use-case/image-to-video.md)
 
@@ -184,7 +185,7 @@ python3 scripts/find.py --model kling-3 --use-case product
 
 ### По моделям
 
-- [Kling 3.0](prompts/by-model/kling-3.md) · 32 промпта · клипы без звука
+- [Kling 3.0](prompts/by-model/kling-3.md) · 33 промпта · клипы без звука
 - [Veo 3](prompts/by-model/veo-3.md) · 7 промптов · генерирует звук
 - [Wan 2.5](prompts/by-model/wan-2.5.md) · 12 промптов · генерирует звук
 - [Runway Gen-4 family](prompts/by-model/runway-gen-4.md) · 3 промпта · клипы без звука
